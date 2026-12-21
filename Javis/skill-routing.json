@@ -1,0 +1,35 @@
+{
+ "version": 1,
+ "skills": {
+  "query-wiki": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "explainer-video": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "lint-wiki": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 3,
+   "used": 0
+  },
+  "giong-doc-edge-tts": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "notes": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}
